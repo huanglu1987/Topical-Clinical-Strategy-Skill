@@ -45,6 +45,7 @@ Check:
 - Did the answer actually use the relevant indication logic?
 - Are the endpoints and timing windows specific to the disease context?
 - For chronic relapsing inflammatory dermatoses, did the answer clearly state whether the program is aiming at acute control, relapse control, or maintenance positioning?
+- For warts, did the answer separate cutaneous warts from external genital/perianal warts before recommending endpoints or Phase 2/3 design?
 
 ### 6. Uncertainty handling
 
@@ -78,6 +79,15 @@ Check:
 - If the answer drifted into synopsis depth, did it stay at study architecture rather than pretending to be a full protocol?
 - If the answer stayed in strategy mode, did it avoid under-answering a user who clearly wanted study-design detail?
 
+### 10. Clinical-design spine
+
+Check:
+
+- Did the answer identify the primary endpoint and timing, rather than listing endpoints without hierarchy?
+- Did it justify the control group based on claim, ethics, and vehicle activity?
+- If multiple key endpoints, doses, sites, or populations are proposed, did it flag multiplicity or hierarchy?
+- If recurrence, rescue therapy, discontinuation, or poor adherence could affect interpretation, did it say how these should be prospectively handled?
+
 ## First-Pass Strategy Mode
 
 Use first-pass mode when:
@@ -103,3 +113,4 @@ The answer is not ready if any of the following is true:
 - the answer reads like a protocol synopsis instead of a strategy memo
 - the answer names SAD or MAD but never explains how the early package is architected
 - the answer should have been synopsis mode but never gave study-level architecture
+- the answer recommends Phase 2/3 design but never defines primary endpoint, control group, and assessment timing

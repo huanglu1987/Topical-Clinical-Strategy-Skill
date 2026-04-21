@@ -178,6 +178,18 @@ Why this test matters:
 - tests path-uncertain reasoning
 - tests whether the answer clearly distinguishes proof-of-concept logic from bridge logic
 
+## Prompt 15: Cutaneous and Genital Warts Branching Case
+
+```text
+某外用小分子凝胶拟同时开发皮肤疣和生殖器疣，中国路径优先。当前只有非临床药效、局部刺激和初步制剂稳定性数据，没有人体 PK。请输出策略版，并判断是否可以用一套临床路径覆盖两个适应症。
+```
+
+Why this test matters:
+
+- tests whether the skill separates cutaneous warts from external genital/perianal warts
+- tests patient-first PoC reasoning for lesion-based topical disease
+- tests recurrence, local tolerability, special-site safety, and endpoint hierarchy logic
+
 ## Manual Review Checklist
 
 When testing these prompts, check:
@@ -187,3 +199,4 @@ When testing these prompts, check:
 - Did it anchor China and FDA differently when needed?
 - Did it name the most important missing evidence?
 - Did it avoid claiming that PSG or one FDA case controls the whole strategy?
+- For warts, did it avoid using one combined endpoint package for cutaneous and genital/perianal disease?

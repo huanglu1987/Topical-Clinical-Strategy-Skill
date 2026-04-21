@@ -13,6 +13,7 @@ These repo files are the primary knowledge base for normal skill use and should 
 - `references/psg-strategy.md`
 - `references/innovative-topical-rules.md`
 - `references/early-phase-design-rules.md`
+- `references/regulatory/clinical-design-core.md`
 - `references/clinicaltrials-strategy.md`
 - `references/formulations/film-forming-solution.md`
 - `references/failure-patterns.md`
@@ -53,10 +54,15 @@ Browse these when the task requires current FDA or CDE support.
 ### FDA Guidance and Approval Sources
 
 - FDA guidance portal: `https://www.fda.gov/regulatory-information/search-fda-guidance-documents`
+- FDA ICH guidance pages for clinical-design backbone, including E8(R1), E9, E9(R1), and E10
 - PSG portal: `https://www.fda.gov/drugs/guidances-drugs/product-specific-guidances-generic-drug-development`
 - Drugs@FDA and review docs: `https://www.accessdata.fda.gov/scripts/cder/daf/`
 - Review package host: `https://www.accessdata.fda.gov/drugsatfda_docs/`
 - ClinicalTrials.gov: `https://clinicaltrials.gov/`
+
+### Official Public-Health Sources
+
+- CDC STI Treatment Guidelines when an indication has public-health management context, such as external genital or perianal warts: `https://www.cdc.gov/std/treatment-guidelines/`
 
 ### China Official Sources
 
@@ -71,9 +77,11 @@ Use for the default rule tree.
 
 - CDE/NMPA guidance
 - FDA general guidance
+- ICH/FDA cross-cutting clinical-design guidance
 - `references/regulatory/china-core.md`
 - `references/regulatory/china-official-source-index.md`
 - `references/regulatory/fda-core.md`
+- `references/regulatory/clinical-design-core.md`
 
 ### Tier 2: Review Practice
 
@@ -84,6 +92,7 @@ Use to understand what FDA actually accepted in public cases.
 - labels
 - review packages
 - curated 505(b)(2) case summaries
+- CDC or other official public-health guidance when disease-management context affects trial design
 - `references/review-cases/topical-fda-cases.md`
 
 ### Tier 3: Supportive Technical Layer
@@ -95,10 +104,12 @@ Use to refine topical formulation logic, especially when discussing complex exte
 - Q1/Q2/Q3 and IVRT/IVPT concepts
 - innovative-topical proof-of-concept and early clinical pharmacology logic
 - `ClinicalTrials.gov` when same-target or same-indication design precedent matters
+- endpoint hierarchy, control choice, estimand-like framing, and multiplicity logic
 - `references/cde-fda-differences.md`
 - `references/psg-strategy.md`
 - `references/innovative-topical-rules.md`
 - `references/early-phase-design-rules.md`
+- `references/regulatory/clinical-design-core.md`
 - `references/clinicaltrials-strategy.md`
 - `references/formulations/film-forming-solution.md`
 - `references/synopsis-template.md`
@@ -133,6 +144,7 @@ Search official sources when:
 - PSG is material to the answer
 - a specific product is cited
 - the user asks how innovative-drug early studies should be designed
+- endpoint hierarchy, control group, multiplicity, or estimand-like treatment-effect wording materially affects the strategy
 - the answer needs links or direct source attribution
 
 ## Registry Query Triggers
@@ -176,7 +188,8 @@ Always read the matching indication module for:
 - vitiligo
 - alopecia areata
 - radiation dermatitis
+- cutaneous warts and external genital/perianal warts
 
-The first four modules still have the deepest worked-example support. The newer expanded modules should still be used, but some of them rely more heavily on current official browsing, registry precedent, and general-rule interpretation.
+The first four modules still have the deepest worked-example support. The newer expanded modules should still be used, but some of them rely more heavily on current official browsing, registry precedent, and general-rule interpretation. Warts should always start with site-based branching because cutaneous and genital/perianal programs usually need different endpoint and safety logic.
 
 Then add official browsing if the user asks for FDA or current position.

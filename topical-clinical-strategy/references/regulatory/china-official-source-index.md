@@ -27,6 +27,7 @@ When answering a user question, the repo summary cards remain the default workin
 Repo derivative:
 
 - `references/regulatory/china-core.md`
+- `references/regulatory/clinical-design-core.md`
 
 Typical use:
 
@@ -87,6 +88,7 @@ Repo derivative:
 
 - `references/regulatory/innovative-core.md`
 - `references/innovative-topical-rules.md`
+- `references/regulatory/clinical-design-core.md`
 
 Typical use:
 
@@ -129,6 +131,7 @@ Typical use:
 Repo derivative:
 
 - `references/regulatory/china-innovative-methods.md`
+- `references/regulatory/clinical-design-core.md`
 
 Typical use:
 

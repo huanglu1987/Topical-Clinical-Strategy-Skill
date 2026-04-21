@@ -1,6 +1,6 @@
 ---
 name: topical-clinical-strategy
-description: Design China and FDA clinical development strategies for locally acting topical small-molecule products such as creams, gels, ointments, lotions, sprays, foams, and film-forming products. Use when Codex needs to assess innovative vs improved new-drug paths, compare conservative and aggressive development routes, judge MUsT/max-use PK or bridge needs, or structure Phase 1-3 strategy for indications including acne, rosacea, superficial fungal infection, androgenetic alopecia, atopic dermatitis, plaque psoriasis, seborrheic dermatitis, vitiligo, alopecia areata, and radiation dermatitis.
+description: Design China and FDA clinical development strategies for locally acting topical small-molecule products such as creams, gels, ointments, lotions, sprays, foams, and film-forming products. Use when Codex needs to assess innovative vs improved new-drug paths, compare conservative and aggressive development routes, judge MUsT/max-use PK or bridge needs, or structure Phase 1-3 strategy for indications including acne, rosacea, superficial fungal infection, androgenetic alopecia, atopic dermatitis, plaque psoriasis, seborrheic dermatitis, vitiligo, alopecia areata, radiation dermatitis, and cutaneous or genital warts.
 ---
 
 # Topical Clinical Strategy
@@ -18,18 +18,19 @@ Use this skill to turn product inputs into a structured clinical-development str
 5. Read `references/cde-fda-differences.md` when both regions matter.
 6. Read `references/regulatory/innovative-core.md` when innovative-drug methodology or early clinical pharmacology questions matter.
 7. Read `references/innovative-topical-rules.md` when innovative-drug logic or true proof-of-concept logic matters.
-8. Read `references/early-phase-design-rules.md` when the user asks how to design early studies, including healthy volunteers versus patients and SAD or MAD logic.
-9. Read `references/regulatory/china-innovative-methods.md` when China-side innovative-drug methods detail matters.
-10. Read `references/output-template.md` before drafting the answer.
-11. Read `references/synopsis-template.md` when the user asks for study-architecture detail.
-12. Read `references/formulations/film-forming-solution.md` when the dosage form is a film-forming solution, film-forming topical, or membrane-forming liquid.
-13. Read `references/clinicaltrials-strategy.md` when same-target or same-indication trial-design precedent matters.
-14. Read the matching indication module under `references/indications/`.
-15. Read `references/case-library/index.md` when a teammate-friendly family pattern or closest-case routing would help.
-16. Read `references/review-cases/topical-fda-cases.md` when FDA precedent matters.
-17. Read `references/known-boundaries.md` before finalizing the answer.
-18. Build the strategy using the decision sequence below.
-19. Output both conservative and aggressive paths.
+8. Read `references/regulatory/clinical-design-core.md` when endpoint hierarchy, control group choice, estimand-like framing, multiplicity, or synopsis architecture matters.
+9. Read `references/early-phase-design-rules.md` when the user asks how to design early studies, including healthy volunteers versus patients and SAD or MAD logic.
+10. Read `references/regulatory/china-innovative-methods.md` when China-side innovative-drug methods detail matters.
+11. Read `references/output-template.md` before drafting the answer.
+12. Read `references/synopsis-template.md` when the user asks for study-architecture detail.
+13. Read `references/formulations/film-forming-solution.md` when the dosage form is a film-forming solution, film-forming topical, or membrane-forming liquid.
+14. Read `references/clinicaltrials-strategy.md` when same-target or same-indication trial-design precedent matters.
+15. Read the matching indication module under `references/indications/`.
+16. Read `references/case-library/index.md` when a teammate-friendly family pattern or closest-case routing would help.
+17. Read `references/review-cases/topical-fda-cases.md` when FDA precedent matters.
+18. Read `references/known-boundaries.md` before finalizing the answer.
+19. Build the strategy using the decision sequence below.
+20. Output both conservative and aggressive paths.
 
 ## Decision Sequence
 
@@ -58,12 +59,14 @@ Make these judgments in order:
 Use evidence in this order:
 
 1. formal CDE/NMPA and FDA guidance
-2. FDA public reviews, labels, review packages
-3. targeted supportive layers:
+2. ICH/FDA cross-cutting clinical-design guidance when endpoint, control, estimand, or multiplicity logic matters
+3. FDA public reviews, labels, review packages
+4. targeted supportive layers:
    - PSG for FDA topical technical expectations
    - ClinicalTrials.gov for same-target or same-indication design precedent
-4. curated case summaries
-5. general development logic
+   - CDC or other official public-health guidance when the indication has public-health management implications
+5. curated case summaries
+6. general development logic
 
 If sources conflict, follow the higher-tier source and explain the lower-tier item as supportive practice rather than a rule.
 
@@ -120,6 +123,7 @@ Read these as needed:
 - `references/output-template.md`
 - `references/synopsis-template.md`
 - `references/early-phase-design-rules.md`
+- `references/regulatory/clinical-design-core.md`
 - `references/output-self-check.md`
 - `references/psg-strategy.md`
 - `references/innovative-topical-rules.md`
@@ -150,3 +154,4 @@ Read these as needed:
 - `references/indications/vitiligo.md`
 - `references/indications/alopecia-areata.md`
 - `references/indications/radiation-dermatitis.md`
+- `references/indications/warts.md`

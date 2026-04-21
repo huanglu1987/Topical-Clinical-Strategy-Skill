@@ -11,7 +11,7 @@ The current version is strongest when:
 - the product is a skin-applied, locally acting small-molecule drug
 - the dosage form is a cream, gel, ointment, lotion, liniment, spray, foam, or film-forming product such as 成膜溶液 / 涂膜剂
 - the user wants strategy-level China, FDA, or dual-region development advice
-- the indication is one of the current ten modules:
+- the indication is one of the current eleven modules:
   - acne
   - rosacea
   - superficial fungal infection
@@ -22,6 +22,7 @@ The current version is strongest when:
   - vitiligo
   - alopecia areata
   - radiation dermatitis
+  - cutaneous or external genital/perianal warts
 
 The first four modules still have the deepest precedent and worked-example support. The newer expanded modules are useful now, but they remain somewhat more dependent on general-rule interpretation, registry precedent, and current official browsing.
 
@@ -29,7 +30,7 @@ The first four modules still have the deepest precedent and worked-example suppo
 
 The skill can still help, but answers should usually stay in first-pass strategy mode, when:
 
-- the indication is outside the current ten modules
+- the indication is outside the current eleven modules
 - the formulation is within scope but highly novel in delivery behavior
 - the active ingredient has only oral precedent and little topical history
 - the target strength is largely hypothesis-driven

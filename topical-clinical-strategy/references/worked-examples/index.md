@@ -42,6 +42,7 @@ For quicker teammate navigation by disease family or mechanism family, use:
 - `worked-examples/alopecia-areata-patchy-cn.md`
 - `worked-examples/radiation-dermatitis-prevention-cn.md`
 - `worked-examples/dutasteride-film-forming-aga-cn-synopsis.md`
+- `worked-examples/warts-cutaneous-genital-branching-cn.md`
 
 ## How to Use
 

@@ -14,22 +14,23 @@ Use this skill to turn product inputs into a structured China/FDA clinical devel
 6. Read `references/cde-fda-differences.md` when both regions matter.
 7. Read `references/regulatory/innovative-core.md` when innovative-drug methodology or early clinical pharmacology questions matter.
 8. Read `references/innovative-topical-rules.md` when innovative-drug logic or proof-of-concept logic matters.
-9. Read `references/early-phase-design-rules.md` when the user asks for detailed early study design.
-10. Read `references/regulatory/china-innovative-methods.md` when China-side innovative-drug methods detail matters.
-11. Read `references/psg-strategy.md` when PSG may matter.
-12. Read `references/formulations/film-forming-solution.md` when the dosage form is a film-forming solution or other in-situ film-forming topical.
-13. Read `references/clinicaltrials-strategy.md` when same-target or same-indication trial-design precedent matters.
-14. Read `references/output-template.md`.
-15. Read `references/synopsis-template.md` when a more detailed study-architecture answer is needed.
-16. Read the relevant indication module under `references/indications/`.
-17. Read `references/case-library/index.md` when a family-based routing shortcut would help a teammate or reviewer.
-18. Read `references/review-cases/topical-fda-cases.md` when FDA precedent matters.
-19. Read `references/failure-patterns.md` and `references/known-boundaries.md` as a pre-answer sanity check.
-20. Read `references/worked-examples/index.md` when a similar demonstration case would help shape the answer.
-21. Read `references/output-self-check.md` before finalizing the answer.
-22. Decide whether official web search or registry search is required.
-23. Build the development logic.
-24. Output both conservative and aggressive paths.
+9. Read `references/regulatory/clinical-design-core.md` when endpoint hierarchy, control choice, estimand-like framing, multiplicity, or synopsis architecture matters.
+10. Read `references/early-phase-design-rules.md` when the user asks for detailed early study design.
+11. Read `references/regulatory/china-innovative-methods.md` when China-side innovative-drug methods detail matters.
+12. Read `references/psg-strategy.md` when PSG may matter.
+13. Read `references/formulations/film-forming-solution.md` when the dosage form is a film-forming solution or other in-situ film-forming topical.
+14. Read `references/clinicaltrials-strategy.md` when same-target or same-indication trial-design precedent matters.
+15. Read `references/output-template.md`.
+16. Read `references/synopsis-template.md` when a more detailed study-architecture answer is needed.
+17. Read the relevant indication module under `references/indications/`.
+18. Read `references/case-library/index.md` when a family-based routing shortcut would help a teammate or reviewer.
+19. Read `references/review-cases/topical-fda-cases.md` when FDA precedent matters.
+20. Read `references/failure-patterns.md` and `references/known-boundaries.md` as a pre-answer sanity check.
+21. Read `references/worked-examples/index.md` when a similar demonstration case would help shape the answer.
+22. Read `references/output-self-check.md` before finalizing the answer.
+23. Decide whether official web search or registry search is required.
+24. Build the development logic.
+25. Output both conservative and aggressive paths.
 
 ## Scope Check
 
@@ -67,12 +68,14 @@ If raw China source files are not locally mirrored, continue with the repo-bundl
 Use evidence in this order:
 
 1. formal CDE/NMPA guidance and FDA guidance
-2. FDA public review documents, review packages, labels
-3. targeted supportive layers:
+2. ICH/FDA clinical-design guidance when endpoint, control, estimand, or multiplicity logic matters
+3. FDA public review documents, review packages, labels
+4. targeted supportive layers:
    - PSG for FDA topical technical expectations
    - ClinicalTrials.gov for same-target or same-indication design precedent
-4. curated case summaries
-5. general development logic
+   - CDC or other official public-health guidance when the indication involves public-health management context
+5. curated case summaries
+6. general development logic
 
 If lower-tier evidence conflicts with higher-tier evidence, follow the higher tier and explain the lower-tier item as a practical signal rather than a rule.
 
@@ -92,6 +95,7 @@ When browsing, prefer official sources only:
 - `accessdata.fda.gov`
 - `cde.org.cn`
 - `nmpa.gov.cn`
+- `cdc.gov` for genital wart and STI-related public-health context
 
 Registry search is recommended when:
 
@@ -133,6 +137,12 @@ After collecting inputs and sources, make these judgments in order:
    - MAD
    - patient PK
    - integrated PK plus signal design
+8. study-design spine:
+   - primary endpoint and timing
+   - control group
+   - estimand-like treatment-effect question
+   - multiplicity or endpoint hierarchy
+   - recurrence, rescue, or missing-data handling
 
 ## Conservative vs Aggressive Paths
 

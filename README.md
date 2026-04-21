@@ -27,6 +27,7 @@
   - 白癜风
   - 斑秃
   - 放射性皮炎
+  - 皮肤疣 / 生殖器疣
 
 ## 仓库结构
 
@@ -132,18 +133,28 @@ bash scripts/install_topical_clinical_strategy_skill.sh
 
 默认不镜像中国官方原始 PDF。
 
+当前覆盖或会调用的官方来源类型包括：
+
+- CDE / NMPA 指导原则与官方发布页面
+- FDA guidance，包括 505(b)(2)、MUsT、适应症指导原则和 ICH 临床设计指导原则
+- FDA PSG，用作外用制剂技术和等效性设计支持层
+- Drugs@FDA、FDA label、review package，用作 FDA 已公开审评实践层
+- ClinicalTrials.gov，用作同靶点、同适应症、同剂型临床设计先例层
+- CDC 等官方公共卫生指南，仅在生殖器/肛周疣等特殊适应症需要疾病管理背景时作为支持层
+
 ## 6. 高价值入口
 
 - [固定提问模板](./TEAM_STANDARD_RUN_TEMPLATE.md)
 - [成膜溶液剂型卡](./topical-clinical-strategy/references/formulations/film-forming-solution.md)
+- [临床设计通用骨架](./topical-clinical-strategy/references/regulatory/clinical-design-core.md)
 - [synopsis 示例：度他雄胺成膜溶液 AGA 中国路径](./topical-clinical-strategy/references/worked-examples/dutasteride-film-forming-aga-cn-synopsis.md)
+- [疣类示例：皮肤疣与生殖器疣分流路径](./topical-clinical-strategy/references/worked-examples/warts-cutaneous-genital-branching-cn.md)
 - [适应症模块目录](./topical-clinical-strategy/references/indications/)
 
 ## 7. 本地校验
 
 ```bash
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" \
-  "$(pwd)/topical-clinical-strategy"
+python3 scripts/validate_skill_structure.py
 ```
 
 安装脚本语法检查：
